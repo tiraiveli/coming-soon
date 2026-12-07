@@ -1,0 +1,81 @@
+/* Tiraiveli coming-soon page. Plain CSS, no build step. */
+:root {
+  --ink: #102a2b;
+  --muted: #4b6264;
+  --brand: #0f3d3e;
+  --accent: #f4c95d;
+  --bg: #fbfaf6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--brand);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.lang {
+  align-self: flex-end;
+  padding: 1rem 1.5rem;
+  font-size: 0.95rem;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1.5rem;
+}
+
+.logo {
+  width: 72px;
+  height: 72px;
+}
+
+h1 {
+  margin: 1rem 0 0.25rem;
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  letter-spacing: -0.02em;
+  color: var(--brand);
+}
+
+.tagline {
+  margin: 0 0 1.5rem;
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+
+.contact {
+  margin: 0;
+}
+
+footer {
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
