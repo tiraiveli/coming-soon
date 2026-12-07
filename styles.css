@@ -64,9 +64,47 @@ h1 {
 }
 
 .tagline {
-  margin: 0 0 1.5rem;
+  margin: 0 0 2rem;
+  max-width: 34rem;
   font-size: 1.2rem;
   color: var(--muted);
+}
+
+.facts {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  max-width: 44rem;
+  width: 100%;
+}
+
+.facts li {
+  background: #fff;
+  border: 1px solid #e3e0d6;
+  border-radius: 12px;
+  padding: 1rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.facts strong {
+  color: var(--brand);
+  font-size: 1.15rem;
+}
+
+.facts span {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 .contact {
